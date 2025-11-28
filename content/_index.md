@@ -8,42 +8,65 @@ design:
   spacing: "6rem"
 
 sections:
-       - block: markdown
-         id: cartaz
-         content:
-           title: ""
-           subtitle: ""
-           text: |
-             ![](xxxiicpnacartaz.png)
-         design:
-           columns: "1"
-           background:
-             color: "#323232"
-###  - block: hero
-###    content:
-###      title: "Welcome to My Website"
-###      text: "Build amazing websites with Hugo Blox - no coding required!"
-###      primary_action:
-###        text: "Get Started"
-###        url: "https://example.com"
-###        icon: "sparkles"
-###      secondary_action:
-###        text: "Learn More"
-###        url: "https://docs.hugoblox.com"
-###      announcement:
-###        text: "🎉 New features available now!"
-###        link:
-###          text: "Read more"
-###          url: "https://example.com/news"
-###    design:
-###      background:
-###        color: '#000000'
-###        text_color_light: true
-####        image:
-####          filename: xxxiicpnacartaz.jpg
-####          size: actual
-###        video:
-###          filename: xxxiicpna.mp4
+  - block: hero
+    content:
+      title: 
+      text: 
+#      primary_action:
+#        text: Get Started
+#        url: https://hugoblox.com/templates/
+#        icon: rocket-launch
+#      secondary_action:
+#        text: Read the docs
+#        url: https://docs.hugoblox.com
+#      announcement:
+#        text: "Announcing the release of version 1."
+#        link:
+#          text: "Read more"
+#          url: "/blog/"
+    design:
+      spacing:
+        padding: [0, 0, 51%, 0]
+        margin: [0, 0, 0, 0]
+      # For full-screen, add `min-h-screen` below
+#      css_class: "dark"
+      background:
+#        color: "navy"
+#        image:
+#          # Add your image background to `assets/media/`.
+#          filename: bg-triangles.svg
+#          filters:
+#            brightness: 0.5
+#          size: cover
+#          position: center
+#          parallax: false
+        video:
+          filename: xxxiicpna.mp4
+  - block: markdown
+    id: cartaz
+    content:
+      title: ""
+      subtitle: ""
+      text: |
+        ![](xxxiicpnacartaz.png)
+    design:
+      columns: "1"
+      background:
+        color: "#323232"
+
+  - block: markdown
+    id: pretix
+    content:
+      title: ""
+      subtitle: ""
+      text: |
+        <pretix-widget event="https://registos.na-pt.org/cpna26/"></pretix-widget><noscript><div class="pretix-widget"><div class="pretix-widget-info-message">JavaScript is disabled in your browser. To access our ticket shop without JavaScript, please <a target="_blank" rel="noopener" href="https://registos.na-pt.org/cpna26/">click here</a>.</div></div></noscript>    
+    design:
+      columns: "1"
+      background:
+        color: "#323232"
+
+
   ###  - block: stats
   ###    content:
   ###      items:
